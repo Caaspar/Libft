@@ -9,14 +9,6 @@ Le but est de recréer une bibliothèque C avec des fonctions de la libc et des 
 make
 ```
 
-## Utilisation
-
-compiler avec :
-
-```bash
-make
-```
-
 ## Contenu
 
 * Fonctions de la libc (`ft_strlen`, `ft_memcpy`, …)
